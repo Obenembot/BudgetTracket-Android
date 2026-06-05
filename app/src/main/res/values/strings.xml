@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Budget Tracker</string>
+    <string name="add_expense">Add Expense</string>
+    <string name="edit_expense">Edit Expense</string>
+    <string name="amount">Amount</string>
+    <string name="category">Category</string>
+    <string name="date">Date</string>
+    <string name="description">Description (optional)</string>
+    <string name="save">Save</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="required">Required</string>
+    <string name="invalid_number">Enter a valid amount</string>
+    <string name="saved">Expense saved</string>
+    <string name="updated">Expense updated</string>
+    <string name="deleted">Expense deleted</string>
+    <string name="delete_title">Delete expense?</string>
+    <string name="delete_message">This action cannot be undone.</string>
+    <string name="no_expenses">No expenses yet. Tap + to add one.</string>
+    <string name="total_expenses">Total expenses</string>
+    <string name="total_label">%1$s</string>
+</resources>
